@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather Forecast Prediction System</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+    <h1>Weather Forecast Prediction System</h1>
+    <p>BS Computer Science Final Year Project</p>
+    <p>Developed By: Muhammad Azam Kamboh & Sheraz Javed</p>
+</div>
+
+<div class="search-box">
+    <input type="text" id="cityInput" placeholder="Search City...">
+    <button onclick="getWeather()">Search</button>
+</div>
+
+<div id="loading" class="loading">
+    Loading Weather Data...
+</div>
+
+<div id="error" class="error">
+    City not found!
+</div>
+
+<div id="weather" class="weather">
+
+<div class="main-card">
+
+<img id="icon">
+
+<h2 id="city"></h2>
+
+<div id="temp" class="temp"></div>
+
+<div id="condition" class="condition"></div>
+
+</div>
+
+<div class="details">
+
+<div class="card">
+<h3>Humidity</h3>
+<p id="humidity"></p>
+</div>
+
+<div class="card">
+<h3>Wind Speed</h3>
+<p id="wind"></p>
+</div>
+
+<div class="card">
+<h3>Pressure</h3>
+<p id="pressure"></p>
+</div>
+
+<div class="card">
+<h3>Air Quality</h3>
+<p id="air"></p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 Weather Forecast Prediction System
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
